@@ -21,10 +21,10 @@ I enjoy turning real-world problems into intelligent systems, automation tools, 
 
 ## 🚀 Featured Projects
 
-- 🛍️ [Kapruka AI Shopping Agent](https://github.com/hamdhanhasmy/kapruka-ai-shopping-agent)
-- 📈 [AI-Powered Demand Forecasting System](https://github.com/hamdhanhasmy/AI-Powered-Demand-Forecasting-System)
-- 🤖 [Automated Python Blogger](https://github.com/hamdhanhasmy/automated-python-blogger-system)
-- 🧠 [Brain Tumor Classification](https://github.com/hamdhanhasmy/brain_tumor_classification)
+-  [Kapruka AI Shopping Agent](https://github.com/hamdhanhasmy/kapruka-ai-shopping-agent)
+-  [AI-Powered Demand Forecasting System](https://github.com/hamdhanhasmy/AI-Powered-Demand-Forecasting-System)
+-  [Automated Python Blogger](https://github.com/hamdhanhasmy/automated-python-blogger-system)
+-  [SmartFleet: Multi-Agent Warehouse Rover Dispatch System](https://github.com/hamdhanhasmy/SmartFleet)
 
 ---
 
@@ -121,7 +121,7 @@ I'm always open to discussing **AI, Machine Learning, Software Engineering, star
 
 - 🌐 **Website:** [www.hamdhan.com](https://www.hamdhan.com)
 - 💼 **LinkedIn:** [linkedin.com/in/hamdhanhasmy](https://www.linkedin.com/in/hamdhanhasmy/)
-- 📧 **Email:** [contact.hamdhan@gmail.com](mailto:contact.hamdhan@gmail.com)
+- 📧 **Email:** [hamdhanhasmy@gmail.com](mailto:hamdhanhasmy@gmail.com)
 - 💻 **GitHub:** [github.com/hamdhanhasmy](https://github.com/hamdhanhasmy)
 
 ---
